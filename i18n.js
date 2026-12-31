@@ -229,7 +229,9 @@ const ID = {
   "Trained a custom CNN on the FER-2013 dataset of 48×48 grayscale face images.": "Melatih CNN rancangan sendiri pada dataset FER-2013 berisi gambar wajah grayscale 48×48.",
   "Used OpenCV for face detection and drew bounding boxes on the live video.": "Menggunakan OpenCV untuk deteksi wajah dan menampilkan kotak pembatas pada video langsung.",
   "Served predictions through a FastAPI backend.": "Menyajikan prediksi melalui backend FastAPI.",
-  "Designed the interface with animated confidence bars for each emotion.": "Merancang antarmuka dengan bar keyakinan beranimasi untuk setiap emosi.",
+  "The interface draws a large face that follows the reading, with an animated bar for each emotion.": "Antarmukanya menggambar wajah besar yang mengikuti hasil bacaan, dengan bar beranimasi untuk setiap emosi.",
+  "A reading of Neutral at 72%, with the drawn face following it": "Hasil bacaan Netral 72%, diikuti oleh wajah yang digambar",
+  "The seven expressions the drawn face can show": "Tujuh ekspresi yang bisa ditampilkan wajah gambar",
   "64.5% accuracy across 7 classes on FER-2013, a dataset where human-level accuracy is around 65%.": "Akurasi 64,5% untuk 7 kelas pada FER-2013, dataset dengan akurasi tingkat manusia sekitar 65%.",
 
   /* Certificates & awards (official course and paper titles stay as printed) */

@@ -144,7 +144,7 @@ const projects = [
     label: "Web App", catLabel: "Computer Vision · Web",
     desc: "Real-time web app that recognises 7 facial expressions from a webcam or uploaded image using a custom CNN.",
     stack: ["TensorFlow", "OpenCV", "FastAPI", "CNN"],
-    img: "assets/projects/aura.png",
+    img: "assets/projects/aura-sampul.jpg",
     metric: ["64.5%", "7-class accuracy"],
     metrics: [["7", "Emotion classes"], ["64.5%", "Accuracy on FER-2013"], ["Real-time", "Webcam inference"]],
     overview: "AURA reads facial expressions in real time. It detects faces from a webcam or an uploaded photo and classifies them into seven emotions: angry, disgust, fear, happy, neutral, sad and surprise.",
@@ -152,10 +152,13 @@ const projects = [
       "Trained a custom CNN on the FER-2013 dataset of 48×48 grayscale face images.",
       "Used OpenCV for face detection and drew bounding boxes on the live video.",
       "Served predictions through a FastAPI backend.",
-      "Designed the interface with animated confidence bars for each emotion.",
+      "The interface draws a large face that follows the reading, with an animated bar for each emotion.",
     ],
     results: "64.5% accuracy across 7 classes on FER-2013, a dataset where human-level accuracy is around 65%.",
-    gallery: ["assets/projects/aura.png"],
+    gallery: [
+      ["assets/projects/aura-1.jpg", "A reading of Neutral at 72%, with the drawn face following it"],
+      ["assets/projects/aura-2.jpg", "The seven expressions the drawn face can show"],
+    ],
   },
 ];
 

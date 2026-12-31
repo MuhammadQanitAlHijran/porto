@@ -172,6 +172,11 @@ const ID = {
   "Tuned the decision threshold based on business cost, not just accuracy.": "Menyesuaikan ambang keputusan berdasarkan biaya bisnis, bukan hanya akurasi.",
   "The cost-optimised threshold reduced simulated fraud losses by 80.2% compared with the baseline.": "Ambang yang dioptimalkan berdasarkan biaya menurunkan simulasi kerugian fraud sebesar 80,2% dibandingkan baseline.",
 
+  "View the code ↗": "Lihat kode ↗",
+  "Every test transaction, with frauds caught and missed": "Semua transaksi uji, dengan fraud yang tertangkap dan yang lolos",
+  "Total loss at each decision threshold": "Total kerugian di setiap ambang keputusan",
+  "Fraud by hour of day and by transaction value": "Fraud menurut jam dan nilai transaksi",
+
   /* Project: Crop */
   "Crop Recommendation System": "Sistem Rekomendasi Tanaman",
   "Predictive Modeling · Field Deployment": "Pemodelan Prediktif · Implementasi Lapangan",

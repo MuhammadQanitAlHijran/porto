@@ -74,7 +74,7 @@ const projects = [
     label: "Big Data", catLabel: "Big Data · Machine Learning",
     desc: "Apache Spark pipeline for large-scale transaction analysis and anomaly classification on 284,807 credit card transactions.",
     stack: ["PySpark", "MLlib", "Streaming", "Parquet"],
-    img: "assets/projects/fraud.png",
+    img: "assets/projects/fraud-sampul.jpg",
     metric: ["80.2%", "loss reduction"],
     metrics: [["284,807", "Transactions"], ["1 : 578", "Fraud imbalance"], ["80.2%", "Fraud-loss reduction"]],
     overview: "Credit card fraud is rare but expensive: only about 1 in 578 transactions is fraudulent. I built a distributed pipeline on Apache Spark to analyse transactions at scale and flag fraud while keeping false alarms manageable.",
@@ -86,7 +86,12 @@ const projects = [
       "Tuned the decision threshold based on business cost, not just accuracy.",
     ],
     results: "The cost-optimised threshold reduced simulated fraud losses by 80.2% compared with the baseline.",
-    gallery: ["assets/projects/fraud.png"],
+    links: [["Open the dashboard", "dashboard/deteksi-fraud.html"], ["View the code", "https://github.com/MuhammadQanitAlHijran/fraud-detection"]],
+    gallery: [
+      ["assets/projects/fraud-1.jpg", "Every test transaction, with frauds caught and missed"],
+      ["assets/projects/fraud-2.jpg", "Total loss at each decision threshold"],
+      ["assets/projects/fraud-3.jpg", "Fraud by hour of day and by transaction value"],
+    ],
   },
   {
     title: "Crop Recommendation System",
